@@ -1,0 +1,57 @@
+{
+ "repos_listed": 147,
+ "repos_scanned": 147,
+ "clone_failures": 0,
+ "repos_passing_every_applicable_check": 0,
+ "by_check": {
+  "release-age": {
+   "fail": 147
+  },
+  "install-scripts": {
+   "fail": 115,
+   "warn": 16,
+   "pass": 16
+  },
+  "exotic-deps": {
+   "fail": 122,
+   "n/a": 21,
+   "pass": 4
+  },
+  "package-manager-pin": {
+   "fail": 145,
+   "pass": 2
+  },
+  "lockfile-committed": {
+   "pass": 119,
+   "warn": 22,
+   "fail": 6
+  },
+  "ci-frozen-install": {
+   "pass": 25,
+   "n/a": 113,
+   "fail": 9
+  },
+  "sensitive-pins": {
+   "fail": 144,
+   "pass": 3
+  },
+  "supabase-scope": {
+   "pass": 142,
+   "warn": 5
+  },
+  "actions-pinned": {
+   "fail": 43,
+   "n/a": 101,
+   "pass": 3
+  },
+  "prt-checkout": {
+   "pass": 41,
+   "n/a": 100,
+   "warn": 6
+  },
+  "audit-signatures": {
+   "warn": 34,
+   "n/a": 113
+  }
+ }
+}
